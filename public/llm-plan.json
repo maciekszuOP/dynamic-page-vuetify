@@ -1,0 +1,14 @@
+{
+  "layout": { "gridColumns": 12 },
+  "components": [
+    { "id": "static-1", "componentName": "StaticInfoWidget", "layout": { "colSpan": 10 } },
+    { "id": "static-2", "componentName": "StaticInfoWidget", "layout": { "colSpan": 2 } },
+
+    { "id": "ts-1", "componentName": "ReportTimestamp", "layout": { "colSpan": 4 } },
+
+    { "id": "assets-1", "componentName": "AssetInventoryChart", "layout": { "colSpan": 8 } },
+
+    { "id": "compliance-1", "componentName": "DeviceComplianceChart", "layout": { "colSpan": 6 } },
+    { "id": "compliance-2", "componentName": "DeviceComplianceChart", "layout": { "colSpan": 6 } }
+  ]
+}

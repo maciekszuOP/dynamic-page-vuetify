@@ -1,0 +1,35 @@
+{
+  "layout": {
+    "gridColumns": 12
+  },
+  "components": [
+    {
+      "id": "hero-1",
+      "componentName": "HeroSection",
+      "layout": { "colSpan": 12 },
+      "props": {
+        "title": "Strona zbudowana dynamicznie!",
+        "subtitle": "Ten layout pochodzi prosto z pliku JSON.",
+        "buttonLabel": "Dowiedz się więcej"
+      }
+    },
+    {
+      "id": "card-1",
+      "componentName": "InfoCard",
+      "layout": { "colSpan": 6 },
+      "props": {
+        "title": "Komponent A",
+        "content": "Jego pozycja i treść są w pełni konfigurowalne."
+      }
+    },
+    {
+      "id": "card-2",
+      "componentName": "InfoCard",
+      "layout": { "colSpan": 6 },
+      "props": {
+        "title": "Komponent B",
+        "content": "Możemy dynamicznie dodawać i usuwać te klocki."
+      }
+    }
+  ]
+}

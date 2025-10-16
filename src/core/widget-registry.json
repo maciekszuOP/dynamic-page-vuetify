@@ -1,0 +1,15 @@
+{
+  "StaticInfoWidget": {
+    "title":   { "source": "literal", "value": "Ogólny Stan Systemu" },
+    "content": { "source": "literal", "value": "System działa poprawnie i wszystkie moduły są aktywne." }
+  },
+  "AssetInventoryChart": {
+    "deviceCounts": { "source": "pinia", "store": "assets", "path": "deviceCounts" }
+  },
+  "ReportTimestamp": {
+    "timestamp": { "source": "function", "name": "getReportTimestamp" }
+  },
+  "DeviceComplianceChart": {
+    "chartData": { "source": "api", "endpoint": "/devices/compliance", "transformKey": "toDonut" }
+  }
+}

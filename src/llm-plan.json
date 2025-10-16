@@ -1,0 +1,20 @@
+{
+  "layout": { "gridColumns": 12 },
+  "components": [
+    {
+      "id": "hero-1",
+      "componentName": "HeroSection",
+      "layout": { "colSpan": 12 }
+    },
+    {
+      "id": "user-card-1",
+      "componentName": "UserWelcomeCard",
+      "layout": { "colSpan": 6 }
+    },
+    {
+      "id": "latest-product-1",
+      "componentName": "LatestProductCard",
+      "layout": { "colSpan": 6 }
+    }
+  ]
+}
